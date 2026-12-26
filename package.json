@@ -1,0 +1,25 @@
+{
+  "name": "obrands-manager",
+  "version": "1.0.0",
+  "description": "O Brands private business management system with remote MCP server",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node test/smoke.js"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "chart.js": "^4.5.1",
+    "express": "^5.3.0",
+    "serverless-http": "^4.0.0",
+    "zod": "^3.25.76"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
